@@ -1,7 +1,7 @@
 {
   "_README": "EE 513 Project 1. Copy this file into your repository as results.json and replace every value with your own measurement. Each entry is [value, uncertainty] in the units named by the key. Use null for anything you did not measure; do not delete keys, and do not invent an uncertainty you cannot defend.",
 
-  "camera": "Unknown",
+  "camera": "Google Pixel 8a main",
   "capture_app": "Open Camera",
   "cfa_pattern": "RGGB",
   "raw_width_px": 4032,
@@ -32,8 +32,8 @@
   "white_level_dn": 1023,
   "vendor_noiseprofile_present": true,
 
-  "dynamic_range_stops": [0.0, 0.0],
-  "dynamic_range_criterion": "state the convention you used, for example SNR = 1 at the low end",
+  "dynamic_range_stops": [11.0, null],
+  "dynamic_range_criterion": "Low end S/N = 1",
 
   "delta_e_metric": "CIEDE2000",
   "colorchecker_reference_set": "ColorChecker24 - After November 2014",
